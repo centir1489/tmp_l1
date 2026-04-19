@@ -1,0 +1,50 @@
+{
+  "groups": [
+    {
+      "id": "9a1f",
+      "name": "Group_1"
+    },
+    {
+      "id": "404c",
+      "name": "Group_2"
+    }
+  ],
+  "items": [
+    {
+      "groupId": "404c",
+      "name_obj": "Object_1",
+      "location_obj": "Location_3",
+      "video_safety_assesment": "Соответствует",
+      "fire_safety_assessment": "Не соответствует",
+      "general_safety_assesmant": "Удовлетворительно",
+      "id": "629e"
+    },
+    {
+      "id": "5a1e",
+      "groupId": "404c",
+      "name_obj": "Object_23",
+      "location_obj": "Location_1",
+      "video_safety_assesment": "Соответствует",
+      "fire_safety_assessment": "Соответствует",
+      "general_safety_assesmant": "Требует доработки"
+    },
+    {
+      "groupId": "9a1f",
+      "name_obj": "Object_22",
+      "location_obj": "Location_2",
+      "video_safety_assesment": "Не соответствует",
+      "fire_safety_assessment": "Соответствует",
+      "general_safety_assesmant": "Требует доработки",
+      "id": "bb03"
+    },
+    {
+      "id": "f181",
+      "groupId": "9a1f",
+      "name_obj": "Object_24",
+      "location_obj": "Location_4",
+      "video_safety_assesment": "Соответствует",
+      "fire_safety_assessment": "Соответствует",
+      "general_safety_assesmant": "Отлично"
+    }
+  ]
+}
